@@ -29,6 +29,12 @@ public class ItemClientFallback implements FallbackFactory<ItemClient> {
                 throw new BizIllegalException(cause);
             }
 
+            @Override
+            public void restoreStock(List<OrderDetailDTO> details) {
+                throw new BizIllegalException(cause);
+            }
+
+
         };
     }
 }

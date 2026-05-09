@@ -43,4 +43,23 @@ public class ItemServiceImpl extends ServiceImpl<ItemMapper, Item> implements II
     public List<ItemDTO> queryItemByIds(Collection<Long> ids) {
         return BeanUtils.copyList(listByIds(ids), ItemDTO.class);
     }
-}
+
+    @Override
+    public void restoreStock(List<OrderDetailDTO> items) {
+        if (items == null || items.isEmpty()) {
+            return;
+        }
+        String sqlStatement = "com.hmall.item.mapper.ItemMapper.updateStock";
+
+        // 1. 回滚核心：先把数量取反（之前扣减，现在加回）
+        for (OrderDetailDTO item : items) {
+            item.setNum(item.getNum() * -1);
+        }
+
+        // 2. 再执行批量更新（真正回滚）
+        executeBatch(items, (sqlSession, entity) -> sqlSession.update(sqlStatement, entity));
+    }
+
+
+    }
+

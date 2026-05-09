@@ -1,9 +1,9 @@
-00:10:36:380  INFO 17956 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
-00:10:36:767  INFO 17956 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
-00:10:36:795  INFO 17956 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-00:10:36:796  INFO 17956 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-00:10:36:797  INFO 17956 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-00:10:37:173 DEBUG 17956 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
+21:14:01:232  INFO 9580 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+21:14:01:764  INFO 9580 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
+21:14:01:798  INFO 9580 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:14:01:799  INFO 9580 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:14:01:799  INFO 9580 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:14:02:196 DEBUG 9580 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
     {
         "id": "item",
         "predicates": [{
@@ -50,66 +50,74 @@
         "uri": "lb://pay-service"
     }
 ]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
-00:10:38:052  INFO 17956 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
-00:10:38:572  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of d5714fed-47bb-441e-beda-d1ab562d3485
-00:10:38:572  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] RpcClient init label, labels = {module=naming, source=sdk}
-00:10:38:574  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-00:10:38:574  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-00:10:38:574  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-00:10:38:574  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-00:10:38:690  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1777853376764_192.168.100.1_3671
-00:10:38:690  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-00:10:38:690  INFO 17956 --- [main] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$462/0x0000000840385840
-00:10:38:690  INFO 17956 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Notify connected event to listeners.
-00:10:38:980  INFO 17956 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
-00:10:39:272  INFO 17956 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 67
-00:10:39:278  INFO 17956 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 67
-00:10:39:581  INFO 17956 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
-00:10:39:594  INFO 17956 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 5.884 seconds (JVM running for 6.493)
-00:10:39:596  INFO 17956 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
-00:10:39:596  INFO 17956 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
-00:10:40:172  INFO 17956 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 68
-00:10:40:183  INFO 17956 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 68
-00:11:25:028  WARN 17956 --- [boundedElastic-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: user-service
-00:11:25:508  INFO 17956 --- [nacos-grpc-client-executor-18] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 75
-00:11:25:509  INFO 17956 --- [nacos-grpc-client-executor-18] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 75
-00:11:29:526  WARN 17956 --- [boundedElastic-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: user-service
-00:11:44:558  INFO 17956 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 76
-00:11:44:572  INFO 17956 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 76
-00:11:52:281  INFO 17956 --- [nacos-grpc-client-executor-29] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 78
-00:11:52:282  INFO 17956 --- [nacos-grpc-client-executor-29] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 78
-00:11:58:203  INFO 17956 --- [nacos-grpc-client-executor-32] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Receive server push request, request = NotifySubscriberRequest, requestId = 80
-00:11:58:204  INFO 17956 --- [nacos-grpc-client-executor-32] com.alibaba.nacos.common.remote.client   : [d5714fed-47bb-441e-beda-d1ab562d3485] Ack server push request, request = NotifySubscriberRequest, requestId = 80
-00:12:08:103  WARN 17956 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-00:12:08:104  WARN 17956 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-00:12:08:104  WARN 17956 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-00:12:08:104  WARN 17956 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-00:12:08:144  INFO 17956 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-00:12:08:152  INFO 17956 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-00:12:08:462  INFO 17956 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-00:12:08:462  INFO 17956 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@3a563fea[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-00:12:08:462  INFO 17956 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1777853376764_192.168.100.1_3671
-00:12:08:466  INFO 17956 --- [nacos-grpc-client-executor-36] c.a.n.c.remote.client.grpc.GrpcClient    : [1777853376764_192.168.100.1_3671]Ignore complete event,isRunning:false,isAbandon=false
-00:12:08:470  INFO 17956 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@28ffd17b[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 37]
-01:02:01:638  INFO 31836 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
-01:02:02:653  INFO 31836 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
-01:02:02:710  INFO 31836 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-01:02:02:710  INFO 31836 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-01:02:02:712  INFO 31836 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-01:02:03:879 DEBUG 31836 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
+21:14:03:098  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+21:14:03:098  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+21:14:03:099  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+21:14:03:100  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+21:14:03:100  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+21:14:03:100  INFO 9580 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+21:14:03:607  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 3cd95cdd-d34c-4f48-a6c6-af611440a3bd
+21:14:03:607  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] RpcClient init label, labels = {module=naming, source=sdk}
+21:14:03:608  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+21:14:03:608  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+21:14:03:608  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+21:14:03:608  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+21:14:03:728  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778188381365_192.168.100.1_14171
+21:14:03:728  INFO 9580 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Notify connected event to listeners.
+21:14:03:728  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+21:14:03:730  INFO 9580 --- [main] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$462/0x0000000840385840
+21:14:04:078  INFO 9580 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+21:14:04:260  INFO 9580 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 3
+21:14:04:273  INFO 9580 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 3
+21:14:04:702  INFO 9580 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
+21:14:04:713  INFO 9580 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 6.352 seconds (JVM running for 7.021)
+21:14:04:715  INFO 9580 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
+21:14:04:716  INFO 9580 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
+21:14:05:259  INFO 9580 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 4
+21:14:05:277  INFO 9580 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 4
+21:17:12:347  INFO 9580 --- [nacos-grpc-client-executor-45] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 11
+21:17:12:347  INFO 9580 --- [nacos-grpc-client-executor-45] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 11
+21:17:13:865  INFO 9580 --- [nacos-grpc-client-executor-48] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 12
+21:17:13:865  INFO 9580 --- [nacos-grpc-client-executor-48] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 12
+21:17:15:596  INFO 9580 --- [nacos-grpc-client-executor-51] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 13
+21:17:15:598  INFO 9580 --- [nacos-grpc-client-executor-51] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 13
+21:26:39:959  INFO 9580 --- [nacos-grpc-client-executor-176] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 15
+21:26:39:959  INFO 9580 --- [nacos-grpc-client-executor-176] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 15
+21:29:55:301  INFO 9580 --- [nacos-grpc-client-executor-219] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 19
+21:29:55:322  INFO 9580 --- [nacos-grpc-client-executor-219] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 19
+21:30:01:437  INFO 9580 --- [nacos-grpc-client-executor-220] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 20
+21:30:01:451  INFO 9580 --- [nacos-grpc-client-executor-220] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 20
+21:30:07:645  INFO 9580 --- [nacos-grpc-client-executor-222] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 22
+21:30:07:658  INFO 9580 --- [nacos-grpc-client-executor-222] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 22
+21:30:10:885  INFO 9580 --- [nacos-grpc-client-executor-223] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 25
+21:30:10:911  INFO 9580 --- [nacos-grpc-client-executor-223] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 25
+21:30:13:106  INFO 9580 --- [nacos-grpc-client-executor-225] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Receive server push request, request = NotifySubscriberRequest, requestId = 27
+21:30:13:119  INFO 9580 --- [nacos-grpc-client-executor-225] com.alibaba.nacos.common.remote.client   : [3cd95cdd-d34c-4f48-a6c6-af611440a3bd] Ack server push request, request = NotifySubscriberRequest, requestId = 27
+21:30:15:165  WARN 9580 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+21:30:15:165  WARN 9580 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+21:30:15:165  WARN 9580 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+21:30:15:166  WARN 9580 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+21:30:15:189  INFO 9580 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+21:30:15:193  INFO 9580 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+21:30:15:501  INFO 9580 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+21:30:15:501  INFO 9580 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@7415d095[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+21:30:15:501  INFO 9580 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778188381365_192.168.100.1_14171
+21:30:15:503  INFO 9580 --- [nacos-grpc-client-executor-228] c.a.n.c.remote.client.grpc.GrpcClient    : [1778188381365_192.168.100.1_14171]Ignore complete event,isRunning:false,isAbandon=false
+21:30:15:508  INFO 9580 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@40eda489[Running, pool size = 7, active threads = 0, queued tasks = 0, completed tasks = 229]
+21:30:22:764  INFO 26320 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+21:30:23:274  INFO 26320 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
+21:30:23:301  INFO 26320 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:30:23:301  INFO 26320 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:30:23:302  INFO 26320 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:30:23:843 DEBUG 26320 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
     {
         "id": "item",
         "predicates": [{
@@ -156,80 +164,74 @@
         "uri": "lb://pay-service"
     }
 ]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
-01:02:05:060  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
-01:02:05:061  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
-01:02:05:061  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
-01:02:05:061  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
-01:02:05:061  INFO 31836 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
-01:02:05:698  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 97b420ce-e880-4e78-9509-e504819510c5
-01:02:05:699  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] RpcClient init label, labels = {module=naming, source=sdk}
-01:02:05:699  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-01:02:05:700  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-01:02:05:700  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-01:02:05:701  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-01:02:05:819  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1777856463887_192.168.100.1_9760
-01:02:05:819  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-01:02:05:819  INFO 31836 --- [main] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$462/0x0000000840385840
-01:02:05:819  INFO 31836 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Notify connected event to listeners.
-01:02:06:209  INFO 31836 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
-01:02:06:354  INFO 31836 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 87
-01:02:06:369  INFO 31836 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 87
-01:02:06:989  INFO 31836 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
-01:02:07:005  INFO 31836 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 9.931 seconds (JVM running for 11.656)
-01:02:07:010  INFO 31836 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
-01:02:07:012  INFO 31836 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
-01:02:07:576  INFO 31836 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 89
-01:02:07:603  INFO 31836 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 89
-01:07:52:697  INFO 31836 --- [nacos-grpc-client-executor-84] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 91
-01:07:52:703  INFO 31836 --- [nacos-grpc-client-executor-84] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 91
-01:07:54:318  INFO 31836 --- [nacos-grpc-client-executor-87] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 92
-01:07:54:319  INFO 31836 --- [nacos-grpc-client-executor-87] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 92
-01:09:10:340  INFO 31836 --- [nacos-grpc-client-executor-106] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 94
-01:09:10:342  INFO 31836 --- [nacos-grpc-client-executor-106] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 94
-01:11:29:331  INFO 31836 --- [nacos-grpc-client-executor-140] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 95
-01:11:29:331  INFO 31836 --- [nacos-grpc-client-executor-140] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 95
-01:21:49:873  INFO 31836 --- [nacos-grpc-client-executor-285] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 98
-01:21:49:891  INFO 31836 --- [nacos-grpc-client-executor-285] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 98
-01:22:00:633  INFO 31836 --- [nacos-grpc-client-executor-288] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 101
-01:22:00:657  INFO 31836 --- [nacos-grpc-client-executor-288] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 101
-01:37:24:345  INFO 31836 --- [nacos-grpc-client-executor-492] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 105
-01:37:24:353  INFO 31836 --- [nacos-grpc-client-executor-492] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 105
-01:37:31:436  INFO 31836 --- [nacos-grpc-client-executor-494] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 107
-01:37:31:449  INFO 31836 --- [nacos-grpc-client-executor-494] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 107
-01:37:37:624  INFO 31836 --- [nacos-grpc-client-executor-495] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 110
-01:37:37:646  INFO 31836 --- [nacos-grpc-client-executor-495] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 110
-01:37:43:314  INFO 31836 --- [nacos-grpc-client-executor-496] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 114
-01:37:43:330  INFO 31836 --- [nacos-grpc-client-executor-496] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 114
-01:55:20:370  INFO 31836 --- [nacos-grpc-client-executor-726] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 118
-01:55:20:387  INFO 31836 --- [nacos-grpc-client-executor-726] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 118
-01:55:32:833  INFO 31836 --- [nacos-grpc-client-executor-729] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Receive server push request, request = NotifySubscriberRequest, requestId = 121
-01:55:32:849  INFO 31836 --- [nacos-grpc-client-executor-729] com.alibaba.nacos.common.remote.client   : [97b420ce-e880-4e78-9509-e504819510c5] Ack server push request, request = NotifySubscriberRequest, requestId = 121
-02:02:27:565  WARN 31836 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-02:02:27:566  WARN 31836 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-02:02:27:569  WARN 31836 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-02:02:27:615  WARN 31836 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-02:02:27:907  INFO 31836 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-02:02:27:916  INFO 31836 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-02:02:28:233  INFO 31836 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-02:02:28:234  INFO 31836 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@45dee438[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-02:02:28:235  INFO 31836 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1777856463887_192.168.100.1_9760
-02:02:28:245  INFO 31836 --- [nacos-grpc-client-executor-814] c.a.n.c.remote.client.grpc.GrpcClient    : [1777856463887_192.168.100.1_9760]Ignore complete event,isRunning:false,isAbandon=false
-02:02:28:321  INFO 31836 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@ea85c08[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 815]
-02:04:08:954  INFO 33312 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
-02:04:09:475  INFO 33312 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
-02:04:09:512  INFO 33312 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-02:04:09:514  INFO 33312 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-02:04:09:514  INFO 33312 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-02:04:09:954 DEBUG 33312 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+21:30:24:748  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+21:30:24:749  INFO 26320 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+21:30:25:241  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of e8237056-5e12-4bfe-81d7-6d6362a2edd7
+21:30:25:242  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] RpcClient init label, labels = {module=naming, source=sdk}
+21:30:25:243  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+21:30:25:243  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+21:30:25:243  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+21:30:25:243  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+21:30:25:361  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778189363001_192.168.100.1_1506
+21:30:25:361  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+21:30:25:361  INFO 26320 --- [main] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$462/0x0000000840385840
+21:30:25:361  INFO 26320 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Notify connected event to listeners.
+21:30:25:714  INFO 26320 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+21:30:25:976  INFO 26320 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 31
+21:30:25:988  INFO 26320 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 31
+21:30:26:312  INFO 26320 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
+21:30:26:323  INFO 26320 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 6.464 seconds (JVM running for 7.201)
+21:30:26:325  INFO 26320 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
+21:30:26:326  INFO 26320 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
+21:30:26:878  INFO 26320 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 32
+21:30:26:898  INFO 26320 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 32
+21:30:29:209  INFO 26320 --- [nacos-grpc-client-executor-12] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 33
+21:30:29:209  INFO 26320 --- [nacos-grpc-client-executor-12] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 33
+21:30:42:646  INFO 26320 --- [nacos-grpc-client-executor-17] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 36
+21:30:42:650  INFO 26320 --- [nacos-grpc-client-executor-17] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 36
+21:30:54:103  INFO 26320 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 38
+21:30:54:105  INFO 26320 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 38
+21:44:00:825  INFO 26320 --- [nacos-grpc-client-executor-195] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 40
+21:44:00:826  INFO 26320 --- [nacos-grpc-client-executor-195] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 40
+21:44:21:180  INFO 26320 --- [nacos-grpc-client-executor-202] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 42
+21:44:21:181  INFO 26320 --- [nacos-grpc-client-executor-202] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 42
+21:56:55:983  INFO 26320 --- [nacos-grpc-client-executor-379] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 44
+21:56:55:994  INFO 26320 --- [nacos-grpc-client-executor-379] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 44
+21:57:04:522  INFO 26320 --- [nacos-grpc-client-executor-381] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 47
+21:57:04:550  INFO 26320 --- [nacos-grpc-client-executor-381] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 47
+22:04:22:499  INFO 26320 --- [nacos-grpc-client-executor-478] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 48
+22:04:22:510  INFO 26320 --- [nacos-grpc-client-executor-478] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 48
+22:04:31:250  INFO 26320 --- [nacos-grpc-client-executor-482] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Receive server push request, request = NotifySubscriberRequest, requestId = 51
+22:04:31:265  INFO 26320 --- [nacos-grpc-client-executor-482] com.alibaba.nacos.common.remote.client   : [e8237056-5e12-4bfe-81d7-6d6362a2edd7] Ack server push request, request = NotifySubscriberRequest, requestId = 51
+22:07:02:208  WARN 26320 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:07:02:209  WARN 26320 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:07:02:216  WARN 26320 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:07:02:220  WARN 26320 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:07:02:245  INFO 26320 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:07:02:251  INFO 26320 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:07:02:557  INFO 26320 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:07:02:558  INFO 26320 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@12e84c94[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:07:02:558  INFO 26320 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778189363001_192.168.100.1_1506
+22:07:02:561  INFO 26320 --- [nacos-grpc-client-executor-517] c.a.n.c.remote.client.grpc.GrpcClient    : [1778189363001_192.168.100.1_1506]Ignore complete event,isRunning:false,isAbandon=false
+22:07:02:566  INFO 26320 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@7261f45b[Running, pool size = 6, active threads = 0, queued tasks = 0, completed tasks = 518]
+22:07:14:024  INFO 24536 --- [main] com.hmall.gateway.GatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+22:07:14:392  INFO 24536 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f3992655-5d5d-3628-8942-d79751412408
+22:07:14:418  INFO 24536 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:07:14:418  INFO 24536 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:07:14:419  INFO 24536 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:07:14:754 DEBUG 24536 --- [main] c.hmall.gateway.rote.DynamicRouteLoader  : 监听到路由配置变更，[
     {
         "id": "item",
         "predicates": [{
@@ -276,67 +278,65 @@
         "uri": "lb://pay-service"
     }
 ]
-02:04:10:934  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
-02:04:10:934  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
-02:04:10:935  INFO 33312 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
-02:04:11:449  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 2cf3ad14-3a4a-4b86-91c2-d6eabe063147
-02:04:11:449  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] RpcClient init label, labels = {module=naming, source=sdk}
-02:04:11:451  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-02:04:11:451  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-02:04:11:452  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-02:04:11:452  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-02:04:11:567  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1777860189637_192.168.100.1_5786
-02:04:11:567  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-02:04:11:567  INFO 33312 --- [main] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$463/0x0000000840383040
-02:04:11:567  INFO 33312 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Notify connected event to listeners.
-02:04:11:913  INFO 33312 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
-02:04:12:143  INFO 33312 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 125
-02:04:12:155  INFO 33312 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 125
-02:04:12:580  INFO 33312 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
-02:04:12:591  INFO 33312 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 6.798 seconds (JVM running for 7.412)
-02:04:12:593  INFO 33312 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
-02:04:12:593  INFO 33312 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
-02:04:13:158  INFO 33312 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 126
-02:04:13:169  INFO 33312 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 126
-02:05:01:305  INFO 33312 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 135
-02:05:01:307  INFO 33312 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 135
-02:05:04:267  INFO 33312 --- [nacos-grpc-client-executor-24] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 136
-02:05:04:279  INFO 33312 --- [nacos-grpc-client-executor-24] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 136
-02:05:07:064  INFO 33312 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 137
-02:05:07:067  INFO 33312 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 137
-02:05:27:290  INFO 33312 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 139
-02:05:27:291  INFO 33312 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 139
-02:21:34:790  INFO 33312 --- [nacos-grpc-client-executor-230] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 142
-02:21:34:812  INFO 33312 --- [nacos-grpc-client-executor-230] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 142
-02:21:40:372  INFO 33312 --- [nacos-grpc-client-executor-231] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 144
-02:21:40:390  INFO 33312 --- [nacos-grpc-client-executor-231] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 144
-02:21:44:320  INFO 33312 --- [nacos-grpc-client-executor-232] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 147
-02:21:44:333  INFO 33312 --- [nacos-grpc-client-executor-232] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 147
-02:21:47:871  INFO 33312 --- [nacos-grpc-client-executor-233] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 149
-02:21:47:885  INFO 33312 --- [nacos-grpc-client-executor-233] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 149
-02:21:51:230  INFO 33312 --- [nacos-grpc-client-executor-234] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 151
-02:21:51:242  INFO 33312 --- [nacos-grpc-client-executor-234] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 151
-02:21:55:178  INFO 33312 --- [nacos-grpc-client-executor-235] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Receive server push request, request = NotifySubscriberRequest, requestId = 154
-02:21:55:188  INFO 33312 --- [nacos-grpc-client-executor-235] com.alibaba.nacos.common.remote.client   : [2cf3ad14-3a4a-4b86-91c2-d6eabe063147] Ack server push request, request = NotifySubscriberRequest, requestId = 154
-02:22:48:941  WARN 33312 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-02:22:48:941  WARN 33312 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-02:22:48:942  WARN 33312 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-02:22:48:950  WARN 33312 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-02:22:49:039  INFO 33312 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-02:22:49:045  INFO 33312 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-02:22:49:361  INFO 33312 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-02:22:49:361  INFO 33312 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@14b38037[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-02:22:49:362  INFO 33312 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1777860189637_192.168.100.1_5786
-02:22:49:366  INFO 33312 --- [nacos-grpc-client-executor-248] c.a.n.c.remote.client.grpc.GrpcClient    : [1777860189637_192.168.100.1_5786]Ignore complete event,isRunning:false,isAbandon=false
-02:22:49:381  INFO 33312 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@180b3e9[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 249]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+22:07:15:638  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+22:07:15:640  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+22:07:15:640  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+22:07:15:640  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+22:07:15:640  INFO 24536 --- [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+22:07:16:121  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 4b9f47c0-e3df-4883-a231-9f38e0ca47e9
+22:07:16:121  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] RpcClient init label, labels = {module=naming, source=sdk}
+22:07:16:122  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:07:16:122  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:07:16:122  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:07:16:123  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+22:07:16:238  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778191573880_192.168.100.1_10122
+22:07:16:238  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:07:16:239  INFO 24536 --- [main] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$462/0x0000000840385840
+22:07:16:238  INFO 24536 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Notify connected event to listeners.
+22:07:16:548  INFO 24536 --- [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+22:07:16:799  INFO 24536 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 58
+22:07:16:810  INFO 24536 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 58
+22:07:17:142  INFO 24536 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP gateway 192.168.49.1:8080 register finished
+22:07:17:154  INFO 24536 --- [main] com.hmall.gateway.GatewayApplication     : Started GatewayApplication in 5.552 seconds (JVM running for 6.161)
+22:07:17:156  INFO 24536 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway.yaml, group=DEFAULT_GROUP
+22:07:17:157  INFO 24536 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=gateway, group=DEFAULT_GROUP
+22:07:17:708  INFO 24536 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 59
+22:07:17:727  INFO 24536 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 59
+22:08:38:054  INFO 24536 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 68
+22:08:38:054  INFO 24536 --- [nacos-grpc-client-executor-27] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 68
+22:08:39:375  INFO 24536 --- [nacos-grpc-client-executor-30] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 69
+22:08:39:376  INFO 24536 --- [nacos-grpc-client-executor-30] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 69
+22:08:44:645  INFO 24536 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 70
+22:08:44:646  INFO 24536 --- [nacos-grpc-client-executor-33] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 70
+22:09:04:424  INFO 24536 --- [nacos-grpc-client-executor-40] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 72
+22:09:04:425  INFO 24536 --- [nacos-grpc-client-executor-40] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 72
+22:09:06:543  INFO 24536 --- [nacos-grpc-client-executor-43] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 75
+22:09:06:543  INFO 24536 --- [nacos-grpc-client-executor-43] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 75
+22:14:28:307  INFO 24536 --- [nacos-grpc-client-executor-113] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 79
+22:14:28:324  INFO 24536 --- [nacos-grpc-client-executor-113] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 79
+22:14:37:617  INFO 24536 --- [nacos-grpc-client-executor-115] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 82
+22:14:37:647  INFO 24536 --- [nacos-grpc-client-executor-115] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 82
+22:19:29:361  INFO 24536 --- [nacos-grpc-client-executor-179] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 84
+22:19:29:382  INFO 24536 --- [nacos-grpc-client-executor-179] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 84
+22:19:38:274  INFO 24536 --- [nacos-grpc-client-executor-181] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Receive server push request, request = NotifySubscriberRequest, requestId = 87
+22:19:38:287  INFO 24536 --- [nacos-grpc-client-executor-181] com.alibaba.nacos.common.remote.client   : [4b9f47c0-e3df-4883-a231-9f38e0ca47e9] Ack server push request, request = NotifySubscriberRequest, requestId = 87
+22:47:57:908  WARN 24536 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:47:57:908  WARN 24536 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:47:57:909  WARN 24536 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:47:57:911  WARN 24536 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:47:57:949  INFO 24536 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:47:57:953  INFO 24536 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:47:58:261  INFO 24536 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:47:58:262  INFO 24536 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@40873a59[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:47:58:262  INFO 24536 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778191573880_192.168.100.1_10122
+22:47:58:264  INFO 24536 --- [nacos-grpc-client-executor-577] c.a.n.c.remote.client.grpc.GrpcClient    : [1778191573880_192.168.100.1_10122]Ignore complete event,isRunning:false,isAbandon=false
+22:47:58:270  INFO 24536 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@38a145c9[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 578]

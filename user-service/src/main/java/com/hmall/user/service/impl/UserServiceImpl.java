@@ -71,16 +71,20 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
         // 1.校验密码
         User user = getById(UserContext.getUser());
         if(user == null || !passwordEncoder.matches(pw, user.getPassword())){
-            // 密码错误
             throw new BizIllegalException("用户密码错误");
         }
-
-        // 2.尝试扣款
-        try {
-            baseMapper.updateMoney(UserContext.getUser(), totalFee);
-        } catch (Exception e) {
-            throw new RuntimeException("扣款失败，可能是余额不足！", e);
+        // 2. 校验金额
+        if (totalFee == null || totalFee <= 0) {
+            throw new BizIllegalException("扣款金额必须大于0");
         }
+        // 3.扣款（接收返回的更新行数）
+        int rows = baseMapper.updateMoney(UserContext.getUser(), totalFee);
+
+        // 4. 判断是否扣款成功
+        if (rows == 0) {
+            throw new RuntimeException("扣款失败，余额不足！");
+        }
+
         log.info("扣款成功");
     }
 }
