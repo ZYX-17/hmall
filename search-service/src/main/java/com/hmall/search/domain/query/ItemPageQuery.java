@@ -1,4 +1,4 @@
-package com.hmall.item.domain.query;
+package com.hmall.search.domain.query;
 
 import com.hmall.common.domain.PageQuery;
 import io.swagger.annotations.ApiModel;

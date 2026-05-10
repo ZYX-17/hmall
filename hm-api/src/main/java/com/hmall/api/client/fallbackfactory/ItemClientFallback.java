@@ -3,6 +3,8 @@ package com.hmall.api.client.fallbackfactory;
 import com.hmall.api.client.ItemClient;
 import com.hmall.api.dto.ItemDTO;
 import com.hmall.api.dto.OrderDetailDTO;
+import com.hmall.common.domain.PageDTO;
+import com.hmall.common.domain.PageQuery;
 import com.hmall.common.exception.BizIllegalException;
 import com.hmall.common.utils.CollUtils;
 import lombok.extern.slf4j.Slf4j;
@@ -16,11 +18,22 @@ public class ItemClientFallback implements FallbackFactory<ItemClient> {
     @Override
     public ItemClient create(Throwable cause) {
         return new ItemClient() {
+    
             @Override
             public List<ItemDTO> queryItemByIds(Collection<Long> ids) {
                 log.error("远程调用ItemClient#queryItemByIds方法出现异常，参数：{}", ids, cause);
                 // 查询购物车允许失败，查询失败，返回空集合
                 return CollUtils.emptyList();
+            }
+
+            @Override
+            public ItemDTO queryItemById(Long id) {
+                return null;
+            }
+
+            @Override
+            public PageDTO<ItemDTO> queryItemByPage(PageQuery query) {
+                return null;
             }
 
             @Override
