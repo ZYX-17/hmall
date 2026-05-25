@@ -1,721 +1,136 @@
-21:13:54:954  INFO 23980 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
-21:13:55:762  INFO 23980 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=277a7247-bd1b-3386-a463-ba9aa87149f6
-21:13:55:803  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:803  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:803  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:829  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:831  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:832  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:832  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$564/0x00000008405af840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:833  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:835  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:836  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:13:55:837  INFO 23980 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
-21:13:55:872  INFO 23980 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-21:13:55:876  INFO 23980 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-21:13:55:935  INFO 23980 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
-21:13:56:028  INFO 23980 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-21:13:59:545  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 2b6643bc-2267-4b96-854e-7ea130faa88d
-21:13:59:545  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] RpcClient init label, labels = {module=naming, source=sdk}
-21:13:59:546  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-21:13:59:546  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-21:13:59:547  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-21:13:59:547  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-21:13:59:666  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778188377305_192.168.100.1_14085
-21:13:59:666  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-21:13:59:666  INFO 23980 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Notify connected event to listeners.
-21:13:59:666  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403d7440
-21:13:59:761 ERROR 23980 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:13:59:762  INFO 23980 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
-21:13:59:769  INFO 23980 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
-21:13:59:770  INFO 23980 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
-21:13:59:775  INFO 23980 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-21:13:59:775  INFO 23980 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
-21:13:59:775  INFO 23980 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
-21:13:59:777  INFO 23980 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:14:00:043  INFO 23980 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
-21:14:00:053  INFO 23980 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-21:14:00:053  INFO 23980 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
-21:14:00:175  INFO 23980 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-21:14:00:175  INFO 23980 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5199 ms
-21:14:00:349  INFO 23980 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-21:14:00:354  INFO 23980 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Receive server push request, request = NotifySubscriberRequest, requestId = 1
-21:14:00:366  INFO 23980 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Ack server push request, request = NotifySubscriberRequest, requestId = 1
-21:14:00:645  INFO 23980 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-21:14:00:712 ERROR 23980 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:14:02:355  INFO 23980 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
-21:14:02:890  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 86c83451-f17f-4930-a9b0-795e855e1da0
-21:14:02:890  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] RpcClient init label, labels = {module=naming, source=sdk}
-21:14:02:891  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-21:14:02:891  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-21:14:02:891  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-21:14:02:891  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-21:14:03:016  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778188380648_192.168.100.1_14168
-21:14:03:016  INFO 23980 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Notify connected event to listeners.
-21:14:03:016  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-21:14:03:016  INFO 23980 --- [main] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403d7440
-21:14:03:037  INFO 23980 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
-21:14:03:081  INFO 23980 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.49.1:8081 register finished
-21:14:03:423  INFO 23980 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
-21:14:03:424  INFO 23980 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
-21:14:03:438  INFO 23980 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
-21:14:03:504  INFO 23980 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 12.281 seconds (JVM running for 12.998)
-21:14:03:508  INFO 23980 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
-21:14:03:509  INFO 23980 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
-21:14:03:509  INFO 23980 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
-21:14:03:564  INFO 23980 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Receive server push request, request = NotifySubscriberRequest, requestId = 2
-21:14:03:578  INFO 23980 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [86c83451-f17f-4930-a9b0-795e855e1da0] Ack server push request, request = NotifySubscriberRequest, requestId = 2
-21:14:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:14:59:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:06:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:09:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:16:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:19:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:26:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:39:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:56:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:15:59:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:06:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:09:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:19:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:26:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:29:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:36:027 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:39:785 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:49:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:16:59:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:06:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:09:783 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:15:172  INFO 23980 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-21:17:15:172  INFO 23980 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-21:17:15:174  INFO 23980 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-21:17:15:390 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:17:15:420 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:17:15:504 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:17:15:524 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:17:15:524 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:17:15:557 DEBUG 23980 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:17:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:19:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:26:027 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:29:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:29:779 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:17:29:780 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:17:29:813 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:17:29:816 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:17:29:817 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:17:29:824 DEBUG 23980 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:17:36:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:39:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:46:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:49:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:56:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:17:59:786 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:09:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:16:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:19:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:26:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:39:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:46:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:49:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:56:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:18:59:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:09:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:16:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:19:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:26:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:36:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:39:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:46:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:56:026 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:19:59:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:09:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:16:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:19:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:26:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:29:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:39:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:46:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:49:785 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:56:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:20:59:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:06:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:09:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:16:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:19:783 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:26:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:39:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:49:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:56:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:21:59:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:06:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:09:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:19:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:26:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:29:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:39:783 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:46:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:22:59:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:09:779 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:19:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:26:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:36:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:39:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:46:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:49:782 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:23:59:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:06:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:09:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:19:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:26:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:39:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:46:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:49:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:24:59:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:09:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:16:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:19:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:26:029 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:29:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:39:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:46:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:56:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:25:59:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:06:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:09:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:16:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:19:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:26:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:29:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:36:331 DEBUG 23980 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:26:36:331 DEBUG 23980 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 613359(Long)
-21:26:36:335 DEBUG 23980 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:26:39:780 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:49:782 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:56:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:26:59:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:06:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:09:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:16:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:19:779 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:26:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:29:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:39:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:27:59:782 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:06:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:09:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:16:024 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:19:778 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:26:025 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:29:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:36:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:39:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:49:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:56:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:28:59:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:06:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:09:781 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:16:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:19:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:26:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:29:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:36:022 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:38:646  INFO 23980 --- [nacos-grpc-client-executor-193] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Receive server push request, request = NotifySubscriberRequest, requestId = 16
-21:29:38:661  INFO 23980 --- [nacos-grpc-client-executor-193] com.alibaba.nacos.common.remote.client   : [2b6643bc-2267-4b96-854e-7ea130faa88d] Ack server push request, request = NotifySubscriberRequest, requestId = 16
-21:29:39:775 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:46:023 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:49:776 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:56:030 ERROR 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:29:59:777 ERROR 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
-21:30:06:024  INFO 23980 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-21:30:06:472  INFO 23980 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.100.128:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
-21:30:06:962  INFO 23980 --- [timeoutChecker_1_1] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x86fb3b14, L:/192.168.100.1:1206 - R:/192.168.100.128:8099]
-21:30:06:967  INFO 23980 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 78 ms, version:1.5.2,role:TMROLE,channel:[id: 0x86fb3b14, L:/192.168.100.1:1206 - R:/192.168.100.128:8099]
-21:30:09:777  INFO 23980 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-21:30:09:777  INFO 23980 --- [timeoutChecker_2_1] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.100.128:3306/hm-item
-21:30:09:778  INFO 23980 --- [timeoutChecker_2_1] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.100.128:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.100.128:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
-21:30:09:789  INFO 23980 --- [timeoutChecker_2_1] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xf3d141ff, L:/192.168.100.1:1232 - R:/192.168.100.128:8099]
-21:30:09:789  INFO 23980 --- [timeoutChecker_2_1] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 9 ms, version:1.5.2,role:RMROLE,channel:[id: 0xf3d141ff, L:/192.168.100.1:1232 - R:/192.168.100.128:8099]
-21:30:10:013  WARN 23980 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-21:30:10:014  WARN 23980 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-21:30:10:014  WARN 23980 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-21:30:10:016  WARN 23980 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-21:30:10:323  INFO 23980 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-21:30:10:326  INFO 23980 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-21:30:10:631  INFO 23980 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-21:30:10:632  INFO 23980 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@31c9ff80[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-21:30:10:632  INFO 23980 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778188380648_192.168.100.1_14168
-21:30:10:633  INFO 23980 --- [nacos-grpc-client-executor-204] c.a.n.c.remote.client.grpc.GrpcClient    : [1778188380648_192.168.100.1_14168]Ignore complete event,isRunning:false,isAbandon=false
-21:30:10:634  INFO 23980 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@37af28db[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 205]
-21:30:10:641  INFO 23980 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-21:30:10:669  INFO 23980 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]) will closed
-21:30:10:672  INFO 23980 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf3d141ff, L:/192.168.100.1:1232 ! R:/192.168.100.128:8099]) will closed
-21:30:15:994  INFO 20504 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
-21:30:16:624  INFO 20504 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=277a7247-bd1b-3386-a463-ba9aa87149f6
-21:30:16:669  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:669  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:669  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:692  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:694  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:695  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:696  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$563/0x000000084059dc40] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:696  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:698  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:699  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:16:701  INFO 20504 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
-21:30:16:731  INFO 20504 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-21:30:16:734  INFO 20504 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-21:30:16:768  INFO 20504 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
-21:30:16:810  INFO 20504 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-21:30:17:077  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 63c18284-cbbd-4f63-aaf7-d07d88f4be46
-21:30:17:078  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] RpcClient init label, labels = {module=naming, source=sdk}
-21:30:17:079  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-21:30:17:079  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-21:30:17:079  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-21:30:17:079  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-21:30:17:199  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778189354840_192.168.100.1_1403
-21:30:17:199  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-21:30:17:199  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000084036b440
-21:30:17:199  INFO 20504 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Notify connected event to listeners.
-21:30:17:235  INFO 20504 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-21:30:17:457  INFO 20504 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.100.128:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
-21:30:17:740  INFO 20504 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x1b699bcc, L:/192.168.100.1:1405 - R:/192.168.100.128:8099]
-21:30:17:743  INFO 20504 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 31 ms, version:1.5.2,role:TMROLE,channel:[id: 0x1b699bcc, L:/192.168.100.1:1405 - R:/192.168.100.128:8099]
-21:30:17:743  INFO 20504 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
-21:30:17:749  INFO 20504 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
-21:30:17:749  INFO 20504 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
-21:30:17:755  INFO 20504 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-21:30:17:755  INFO 20504 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
-21:30:17:755  INFO 20504 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
-21:30:17:756  INFO 20504 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-21:30:17:781  INFO 20504 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Receive server push request, request = NotifySubscriberRequest, requestId = 29
-21:30:17:794  INFO 20504 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [63c18284-cbbd-4f63-aaf7-d07d88f4be46] Ack server push request, request = NotifySubscriberRequest, requestId = 29
-21:30:17:933  INFO 20504 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
-21:30:17:944  INFO 20504 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-21:30:17:944  INFO 20504 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
-21:30:18:062  INFO 20504 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-21:30:18:062  INFO 20504 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2060 ms
-21:30:18:228  INFO 20504 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-21:30:18:661  INFO 20504 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-21:30:18:741  INFO 20504 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-21:30:18:741  INFO 20504 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.100.128:3306/hm-item
-21:30:18:741  INFO 20504 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.100.128:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.100.128:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
-21:30:18:754  INFO 20504 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x1d6c3a4d, L:/192.168.100.1:1413 - R:/192.168.100.128:8099]
-21:30:18:754  INFO 20504 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 10 ms, version:1.5.2,role:RMROLE,channel:[id: 0x1d6c3a4d, L:/192.168.100.1:1413 - R:/192.168.100.128:8099]
-21:30:20:867  INFO 20504 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
-21:30:21:428  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd
-21:30:21:428  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] RpcClient init label, labels = {module=naming, source=sdk}
-21:30:21:428  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-21:30:21:428  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-21:30:21:428  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-21:30:21:429  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-21:30:21:543  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778189359186_192.168.100.1_1433
-21:30:21:543  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-21:30:21:543  INFO 20504 --- [main] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000084036b440
-21:30:21:543  INFO 20504 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Notify connected event to listeners.
-21:30:21:590  INFO 20504 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
-21:30:21:608  INFO 20504 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.49.1:8081 register finished
-21:30:22:116  INFO 20504 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Receive server push request, request = NotifySubscriberRequest, requestId = 30
-21:30:22:125  INFO 20504 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [f7210ca0-01cd-4aaa-bd15-c2a3ae07f3fd] Ack server push request, request = NotifySubscriberRequest, requestId = 30
-21:30:22:482  INFO 20504 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
-21:30:22:486  INFO 20504 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
-21:30:22:530  INFO 20504 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
-21:30:22:764  INFO 20504 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 10.054 seconds (JVM running for 10.854)
-21:30:22:771  INFO 20504 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
-21:30:22:772  INFO 20504 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
-21:30:22:773  INFO 20504 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
-21:30:29:123  INFO 20504 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-21:30:29:124  INFO 20504 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-21:30:29:125  INFO 20504 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-21:30:29:184 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:30:29:232 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 613359(Long)
-21:30:29:258 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:30:30:378  WARN 20504 --- [http-nio-8081-exec-2] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@629dcd53] Transaction not enabled
-21:30:30:379 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:30:30:393 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 613359(Long)
-21:30:31:719  INFO 20504 --- [rpcDispatch_RMROLE_1_1_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870081,branchId=36806029821870090,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:30:31:720  INFO 20504 --- [rpcDispatch_RMROLE_1_1_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870081 36806029821870090 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:30:31:722  INFO 20504 --- [rpcDispatch_RMROLE_1_1_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-21:30:41:486 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:30:41:486 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 613359(Long)
-21:30:41:492 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:30:41:629  WARN 20504 --- [http-nio-8081-exec-4] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@ccd5021] Transaction not enabled
-21:30:41:629 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:30:41:629 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 613359(Long)
-21:30:42:558  INFO 20504 --- [rpcDispatch_RMROLE_1_2_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870094,branchId=36806029821870101,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:30:42:559  INFO 20504 --- [rpcDispatch_RMROLE_1_2_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870094 36806029821870101 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:30:42:559  INFO 20504 --- [rpcDispatch_RMROLE_1_2_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-21:31:30:708  WARN 20504 --- [http-nio-8081-exec-10] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@65f83cb8] Transaction not enabled
-21:31:30:711 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:31:30:711 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: -1(Integer), 613359(Long)
-21:32:35:538  INFO 20504 --- [rpcDispatch_RMROLE_1_3_32] i.s.c.r.p.client.RmUndoLogProcessor      : rm handle undo log process:UndoLogDeleteRequest{resourceId='jdbc:mysql://192.168.100.128:3306/hm-item', saveDays=7, branchType=AT}
-21:44:00:489 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:44:00:490 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:44:00:538 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:44:00:555 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:44:00:556 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:44:00:574 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:44:04:515 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:44:04:516 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-21:44:04:517 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:44:29:465 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:44:29:468 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-21:44:29:470 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:44:29:567  WARN 20504 --- [http-nio-8081-exec-5] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1d5acf1f] Transaction not enabled
-21:44:29:568 DEBUG 20504 --- [http-nio-8081-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:44:29:568 DEBUG 20504 --- [http-nio-8081-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 317578(Long)
-21:44:30:522  INFO 20504 --- [rpcDispatch_RMROLE_1_4_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870104,branchId=36806029821870113,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:44:30:522  INFO 20504 --- [rpcDispatch_RMROLE_1_4_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870104 36806029821870113 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:44:30:522  INFO 20504 --- [rpcDispatch_RMROLE_1_4_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-21:46:52:255 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:46:52:256 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:46:52:272 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:46:52:274 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:46:52:275 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:46:52:277 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:46:53:902 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:46:53:902 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-21:46:53:904 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:46:56:887 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:46:56:888 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-21:46:56:889 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:46:57:005  WARN 20504 --- [http-nio-8081-exec-7] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@469c135b] Transaction not enabled
-21:46:57:005 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:46:57:006 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 317578(Long)
-21:46:57:548  INFO 20504 --- [rpcDispatch_RMROLE_1_5_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870116,branchId=36806029821870124,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:46:57:548  INFO 20504 --- [rpcDispatch_RMROLE_1_5_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870116 36806029821870124 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:46:57:548  INFO 20504 --- [rpcDispatch_RMROLE_1_5_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-21:49:56:369 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:49:56:369 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:49:56:398 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:49:56:403 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:49:56:404 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:49:56:408 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:50:03:593 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:50:03:593 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:50:03:621 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:50:03:623 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:50:03:625 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:50:03:629 DEBUG 20504 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:50:03:837 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:50:03:838 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:50:03:855 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:50:03:856 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:50:03:857 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:50:03:860 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:50:13:925 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:50:13:926 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:50:13:943 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:50:13:944 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:50:13:944 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:50:13:948 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:50:14:956 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:50:14:956 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 613359(Long)
-21:50:14:958 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:50:19:001 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:50:19:001 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 613359(Long)
-21:50:19:003 DEBUG 20504 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:50:19:076  WARN 20504 --- [http-nio-8081-exec-7] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@230364bb] Transaction not enabled
-21:50:19:077 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:50:19:077 DEBUG 20504 --- [http-nio-8081-exec-7] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 613359(Long)
-21:50:19:525  INFO 20504 --- [rpcDispatch_RMROLE_1_6_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870127,branchId=36806029821870135,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:50:19:525  INFO 20504 --- [rpcDispatch_RMROLE_1_6_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870127 36806029821870135 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:50:19:525  INFO 20504 --- [rpcDispatch_RMROLE_1_6_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-21:57:18:157 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-21:57:18:159 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-21:57:18:187 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-21:57:18:190 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-21:57:18:190 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-21:57:18:194 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-21:58:24:125 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:58:24:125 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-21:58:24:128 DEBUG 20504 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:58:31:641 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-21:58:31:642 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-21:58:31:643 DEBUG 20504 --- [http-nio-8081-exec-4] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-21:58:31:714  WARN 20504 --- [http-nio-8081-exec-10] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@49968f53] Transaction not enabled
-21:58:31:715 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-21:58:31:715 DEBUG 20504 --- [http-nio-8081-exec-10] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 14741770661(Long)
-21:58:32:522  INFO 20504 --- [rpcDispatch_RMROLE_1_7_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870138,branchId=36806029821870146,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-21:58:32:522  INFO 20504 --- [rpcDispatch_RMROLE_1_7_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870138 36806029821870146 jdbc:mysql://192.168.100.128:3306/hm-item null
-21:58:32:522  INFO 20504 --- [rpcDispatch_RMROLE_1_7_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:03:42:421 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:03:42:422 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:03:42:451 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:03:42:451 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:03:42:452 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:03:42:455 DEBUG 20504 --- [http-nio-8081-exec-8] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:03:47:423 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:03:47:423 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:03:47:448 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:03:47:453 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:03:47:453 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:03:47:458 DEBUG 20504 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:04:44:249 DEBUG 20504 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:04:44:250 DEBUG 20504 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-22:04:44:252 DEBUG 20504 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:04:44:388  WARN 20504 --- [http-nio-8081-exec-1] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15224118] Transaction not enabled
-22:04:44:388 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:04:44:389 DEBUG 20504 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 14741770661(Long)
-22:04:44:535  INFO 20504 --- [rpcDispatch_RMROLE_1_8_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870149,branchId=36806029821870155,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:04:44:535  INFO 20504 --- [rpcDispatch_RMROLE_1_8_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870149 36806029821870155 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:04:44:535  INFO 20504 --- [rpcDispatch_RMROLE_1_8_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:07:02:156  WARN 20504 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-22:07:02:156  WARN 20504 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-22:07:02:156  WARN 20504 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-22:07:02:160  WARN 20504 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-22:07:02:589  INFO 20504 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-22:07:02:594  INFO 20504 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-22:07:02:898  INFO 20504 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-22:07:02:899  INFO 20504 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@231016c4[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-22:07:02:899  INFO 20504 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778189359186_192.168.100.1_1433
-22:07:02:902  INFO 20504 --- [nacos-grpc-client-executor-458] c.a.n.c.remote.client.grpc.GrpcClient    : [1778189359186_192.168.100.1_1433]Ignore complete event,isRunning:false,isAbandon=false
-22:07:02:909  INFO 20504 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1bb6aef7[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 459]
-22:07:02:916  INFO 20504 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-22:07:02:958  INFO 20504 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-22:07:02:965  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]
-22:07:02:965  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]
-22:07:02:966  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]
-22:07:02:967  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]
-22:07:02:967  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]) will closed
-22:07:02:968  INFO 20504 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x1d6c3a4d, L:/192.168.100.1:1413 ! R:/192.168.100.128:8099]) will closed
-22:07:37:814  INFO 29484 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
-22:07:38:395  INFO 29484 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=277a7247-bd1b-3386-a463-ba9aa87149f6
-22:07:38:438  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:438  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:439  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:459  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:463  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:464  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:465  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$563/0x000000084059d840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:465  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:468  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:469  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:38:472  INFO 29484 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
-22:07:38:511  INFO 29484 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-22:07:38:515  INFO 29484 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
-22:07:38:554  INFO 29484 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
-22:07:38:607  INFO 29484 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-22:07:38:871  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 3de79980-78fd-4a89-899f-6570556666b1
-22:07:38:871  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] RpcClient init label, labels = {module=naming, source=sdk}
-22:07:38:873  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-22:07:38:873  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-22:07:38:873  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-22:07:38:873  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-22:07:38:990  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778191596631_192.168.100.1_10573
-22:07:38:990  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-22:07:38:990  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000084036bc40
-22:07:38:990  INFO 29484 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Notify connected event to listeners.
-22:07:39:022  INFO 29484 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-22:07:39:301  INFO 29484 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.100.128:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
-22:07:39:579  INFO 29484 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Receive server push request, request = NotifySubscriberRequest, requestId = 64
-22:07:39:586  INFO 29484 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [3de79980-78fd-4a89-899f-6570556666b1] Ack server push request, request = NotifySubscriberRequest, requestId = 64
-22:07:39:631  INFO 29484 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x4cc2af31, L:/192.168.100.1:10578 - R:/192.168.100.128:8099]
-22:07:39:634  INFO 29484 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 31 ms, version:1.5.2,role:TMROLE,channel:[id: 0x4cc2af31, L:/192.168.100.1:10578 - R:/192.168.100.128:8099]
-22:07:39:634  INFO 29484 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
-22:07:39:640  INFO 29484 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
-22:07:39:641  INFO 29484 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
-22:07:39:647  INFO 29484 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
-22:07:39:647  INFO 29484 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
-22:07:39:647  INFO 29484 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
-22:07:39:653  INFO 29484 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-22:07:40:044  INFO 29484 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
-22:07:40:051  INFO 29484 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-22:07:40:051  INFO 29484 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
-22:07:40:166  INFO 29484 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-22:07:40:166  INFO 29484 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2343 ms
-22:07:40:358  INFO 29484 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-22:07:40:537  INFO 29484 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-22:07:40:602  INFO 29484 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
-22:07:40:602  INFO 29484 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.100.128:3306/hm-item
-22:07:40:602  INFO 29484 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.100.128:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.100.128:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
-22:07:40:609  INFO 29484 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x1abd2b3b, L:/192.168.100.1:10590 - R:/192.168.100.128:8099]
-22:07:40:609  INFO 29484 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 5 ms, version:1.5.2,role:RMROLE,channel:[id: 0x1abd2b3b, L:/192.168.100.1:10590 - R:/192.168.100.128:8099]
-22:07:42:125  INFO 29484 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 22fa5feb-81f1-467e-8692-c35ff5fdf782
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] RpcClient init label, labels = {module=naming, source=sdk}
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
-22:07:42:637  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
-22:07:42:753  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778191600395_192.168.100.1_10607
-22:07:42:753  INFO 29484 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Notify connected event to listeners.
-22:07:42:753  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
-22:07:42:753  INFO 29484 --- [main] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x000000084036bc40
-22:07:42:782  INFO 29484 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
-22:07:42:791  INFO 29484 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.49.1:8081 register finished
-22:07:43:157  INFO 29484 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
-22:07:43:159  INFO 29484 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
-22:07:43:176  INFO 29484 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
-22:07:43:251  INFO 29484 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 8.616 seconds (JVM running for 9.396)
-22:07:43:257  INFO 29484 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
-22:07:43:258  INFO 29484 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
-22:07:43:259  INFO 29484 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
-22:07:43:308  INFO 29484 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Receive server push request, request = NotifySubscriberRequest, requestId = 66
-22:07:43:324  INFO 29484 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [22fa5feb-81f1-467e-8692-c35ff5fdf782] Ack server push request, request = NotifySubscriberRequest, requestId = 66
-22:08:38:931  INFO 29484 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-22:08:38:931  INFO 29484 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-22:08:38:932  INFO 29484 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-22:08:39:033 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:08:39:048 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:08:39:097 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:08:39:102 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:08:39:102 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:08:39:110 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:08:41:128 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (category = ? AND status = ?)
-22:08:41:128 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 休闲鞋(String), 1(Integer)
-22:08:41:288 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:08:41:290 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (category = ? AND status = ?) ORDER BY update_time DESC LIMIT ?
-22:08:41:290 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 休闲鞋(String), 1(Integer), 20(Long)
-22:08:41:320 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:08:47:876 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:08:47:877 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long)
-22:08:47:880 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:09:04:233 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:09:04:316 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 40305713537(Long)
-22:09:04:322 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:09:05:423  WARN 29484 --- [http-nio-8081-exec-5] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@41a75a4a] Transaction not enabled
-22:09:05:424 DEBUG 29484 --- [http-nio-8081-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:09:05:453 DEBUG 29484 --- [http-nio-8081-exec-5] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 40305713537(Long)
-22:09:06:561  INFO 29484 --- [rpcDispatch_RMROLE_1_1_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870158,branchId=36806029821870168,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:09:06:568  INFO 29484 --- [rpcDispatch_RMROLE_1_1_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870158 36806029821870168 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:09:06:571  INFO 29484 --- [rpcDispatch_RMROLE_1_1_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:14:51:850 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:14:51:852 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:14:51:877 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:14:51:880 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:14:51:880 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:14:51:885 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:14:53:516 DEBUG 29484 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:14:53:517 DEBUG 29484 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-22:14:53:524 DEBUG 29484 --- [http-nio-8081-exec-10] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:14:55:641 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:14:55:642 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-22:14:55:645 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:14:55:811  WARN 29484 --- [http-nio-8081-exec-2] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@fbe11b] Transaction not enabled
-22:14:55:813 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:14:55:815 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 14741770661(Long)
-22:14:56:536  INFO 29484 --- [rpcDispatch_RMROLE_1_2_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870171,branchId=36806029821870179,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:14:56:536  INFO 29484 --- [rpcDispatch_RMROLE_1_2_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870171 36806029821870179 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:14:56:536  INFO 29484 --- [rpcDispatch_RMROLE_1_2_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:20:55:754 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:20:55:755 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:20:55:771 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:20:55:773 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:20:55:773 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:20:55:779 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:21:05:771 DEBUG 29484 --- [http-nio-8081-exec-7] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:21:05:771 DEBUG 29484 --- [http-nio-8081-exec-7] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 14741770661(Long)
-22:21:05:773 DEBUG 29484 --- [http-nio-8081-exec-7] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:21:05:845  WARN 29484 --- [http-nio-8081-exec-8] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@697dba2b] Transaction not enabled
-22:21:05:847 DEBUG 29484 --- [http-nio-8081-exec-8] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:21:05:848 DEBUG 29484 --- [http-nio-8081-exec-8] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 14741770661(Long)
-22:21:06:518  INFO 29484 --- [rpcDispatch_RMROLE_1_3_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870182,branchId=36806029821870188,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:21:06:518  INFO 29484 --- [rpcDispatch_RMROLE_1_3_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870182 36806029821870188 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:21:06:518  INFO 29484 --- [rpcDispatch_RMROLE_1_3_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:22:05:979  WARN 29484 --- [http-nio-8081-exec-1] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@611d66bb] Transaction not enabled
-22:22:05:981 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:22:05:981 DEBUG 29484 --- [http-nio-8081-exec-1] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: -1(Integer), 14741770661(Long)
-22:24:40:944 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:24:40:945 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:24:40:965 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:24:40:970 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:24:40:971 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:24:40:980 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:24:47:215 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:24:47:217 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-22:24:47:222 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:24:49:172 DEBUG 29484 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:24:49:174 DEBUG 29484 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-22:24:49:176 DEBUG 29484 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:24:49:287  WARN 29484 --- [http-nio-8081-exec-4] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@667be47b] Transaction not enabled
-22:24:49:287 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:24:49:288 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 317578(Long)
-22:24:49:558  INFO 29484 --- [rpcDispatch_RMROLE_1_4_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870191,branchId=36806029821870199,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:24:49:558  INFO 29484 --- [rpcDispatch_RMROLE_1_4_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870191 36806029821870199 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:24:49:558  INFO 29484 --- [rpcDispatch_RMROLE_1_4_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:25:49:368  WARN 29484 --- [http-nio-8081-exec-9] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5b673c1d] Transaction not enabled
-22:25:49:370 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:25:49:370 DEBUG 29484 --- [http-nio-8081-exec-9] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: -1(Integer), 317578(Long)
-22:27:19:093 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==>  Preparing: SELECT COUNT(*) FROM item WHERE (status = ?)
-22:27:19:094 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : ==> Parameters: 1(Integer)
-22:27:19:125 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.i.m.ItemMapper.selectPage_mpCount    : <==      Total: 1
-22:27:19:127 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==>  Preparing: SELECT id, name, price, stock, image, category, brand, spec, sold, comment_count, isAD, status, create_time, update_time, creater, updater FROM item WHERE (status = ?) ORDER BY update_time DESC LIMIT ?
-22:27:19:128 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : ==> Parameters: 1(Integer), 20(Long)
-22:27:19:132 DEBUG 29484 --- [http-nio-8081-exec-2] c.h.item.mapper.ItemMapper.selectPage    : <==      Total: 20
-22:27:23:891 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
-22:27:23:892 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
-22:27:23:894 DEBUG 29484 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
-22:27:23:995  WARN 29484 --- [http-nio-8081-exec-6] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@33df9fa] Transaction not enabled
-22:27:23:995 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:27:23:995 DEBUG 29484 --- [http-nio-8081-exec-6] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: 1(Integer), 317578(Long)
-22:27:24:535  INFO 29484 --- [rpcDispatch_RMROLE_1_5_32] i.s.c.r.p.c.RmBranchCommitProcessor      : rm client handle branch commit process:xid=192.168.100.128:8099:36806029821870202,branchId=36806029821870208,branchType=AT,resourceId=jdbc:mysql://192.168.100.128:3306/hm-item,applicationData=null
-22:27:24:536  INFO 29484 --- [rpcDispatch_RMROLE_1_5_32] io.seata.rm.AbstractRMHandler            : Branch committing: 192.168.100.128:8099:36806029821870202 36806029821870208 jdbc:mysql://192.168.100.128:3306/hm-item null
-22:27:24:536  INFO 29484 --- [rpcDispatch_RMROLE_1_5_32] io.seata.rm.AbstractRMHandler            : Branch commit result: PhaseTwo_Committed
-22:28:24:059  WARN 29484 --- [http-nio-8081-exec-4] c.h.item.service.impl.ItemServiceImpl    : SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@31dc6362] Transaction not enabled
-22:28:24:060 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==>  Preparing: UPDATE item SET stock = stock - ? WHERE id = ?
-22:28:24:061 DEBUG 29484 --- [http-nio-8081-exec-4] c.h.item.mapper.ItemMapper.updateStock   : ==> Parameters: -1(Integer), 317578(Long)
-22:47:57:895  WARN 29484 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
-22:47:57:896  WARN 29484 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
-22:47:57:896  WARN 29484 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
-22:47:57:897  WARN 29484 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
-22:47:58:313  INFO 29484 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
-22:47:58:316  INFO 29484 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
-22:47:58:627  INFO 29484 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
-22:47:58:628  INFO 29484 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@4dcc1158[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
-22:47:58:628  INFO 29484 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778191600395_192.168.100.1_10607
-22:47:58:632  INFO 29484 --- [nacos-grpc-client-executor-494] c.a.n.c.remote.client.grpc.GrpcClient    : [1778191600395_192.168.100.1_10607]Ignore complete event,isRunning:false,isAbandon=false
-22:47:58:633  INFO 29484 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@532195e5[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 495]
-22:47:58:648  INFO 29484 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-22:47:58:698  INFO 29484 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-22:47:58:702  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]
-22:47:58:703  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]
-22:47:58:703  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]
-22:47:58:705  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]
-22:47:58:706  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]) will closed
-22:47:58:708  INFO 29484 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x1abd2b3b, L:/192.168.100.1:10590 ! R:/192.168.100.128:8099]) will closed
+22:44:45:114  INFO 7668 --- [main] com.hmall.item.ItemApplication           : The following 1 profile is active: "local"
+22:44:45:944  INFO 7668 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=bfcccd1e-2ae5-321b-851f-479d8af045ff
+22:44:45:980  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:45:980  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:45:980  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:003  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:007  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:008  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:009  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$563/0x00000008405ad440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:009  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:012  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:013  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:46:015  INFO 7668 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+22:44:46:079  INFO 7668 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+22:44:46:087  INFO 7668 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+22:44:46:139  INFO 7668 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+22:44:46:220  INFO 7668 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+22:44:46:526  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 3867d62e-4a63-40a2-aae1-83791f021eeb
+22:44:46:526  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] RpcClient init label, labels = {module=naming, source=sdk}
+22:44:46:528  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:44:46:528  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:44:46:528  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:44:46:528  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+22:44:46:649  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778453024948_192.168.100.1_14931
+22:44:46:649  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:44:46:649  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000840373440
+22:44:46:649  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Notify connected event to listeners.
+22:44:46:691  INFO 7668 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
+22:44:46:970  INFO 7668 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.100.128:8099,msg:< RegisterTMRequest{applicationId='item-service', transactionServiceGroup='hmall'} >
+22:44:47:239  INFO 7668 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Receive server push request, request = NotifySubscriberRequest, requestId = 11
+22:44:47:252  INFO 7668 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Ack server push request, request = NotifySubscriberRequest, requestId = 11
+22:44:47:340  INFO 7668 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x70140a67, L:/192.168.100.1:14937 - R:/192.168.100.128:8099]
+22:44:47:342  INFO 7668 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 39 ms, version:1.5.2,role:TMROLE,channel:[id: 0x70140a67, L:/192.168.100.1:14937 - R:/192.168.100.128:8099]
+22:44:47:344  INFO 7668 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[item-service] txServiceGroup[hmall]
+22:44:47:350  INFO 7668 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+22:44:47:351  INFO 7668 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+22:44:47:356  INFO 7668 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+22:44:47:356  INFO 7668 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[item-service] txServiceGroup[hmall]
+22:44:47:356  INFO 7668 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+22:44:47:357  INFO 7668 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+22:44:47:580  INFO 7668 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+22:44:47:590  INFO 7668 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:44:47:590  INFO 7668 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:44:47:738  INFO 7668 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:44:47:739  INFO 7668 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2604 ms
+22:44:47:937  INFO 7668 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+22:44:48:284  INFO 7668 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+22:44:48:359  INFO 7668 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.100.128:8099
+22:44:48:360  INFO 7668 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.100.128:3306/hm-item
+22:44:48:361  INFO 7668 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.100.128:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.100.128:3306/hm-item', applicationId='item-service', transactionServiceGroup='hmall'} >
+22:44:48:373  INFO 7668 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x91f65153, L:/192.168.100.1:14948 - R:/192.168.100.128:8099]
+22:44:48:373  INFO 7668 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 9 ms, version:1.5.2,role:RMROLE,channel:[id: 0x91f65153, L:/192.168.100.1:14948 - R:/192.168.100.128:8099]
+22:44:50:441  INFO 7668 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:44:51:177  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 73a24e80-566e-4d35-9b8d-defb9d55a2d5
+22:44:51:178  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] RpcClient init label, labels = {module=naming, source=sdk}
+22:44:51:178  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:44:51:178  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:44:51:178  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:44:51:179  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Try to connect to server on start up, server: {serverIp = '192.168.100.128', server main port = 8848}
+22:44:51:299  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Success to connect to server [192.168.100.128:8848] on start up, connectionId = 1778453029600_192.168.100.1_1103
+22:44:51:299  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Notify connected event to listeners.
+22:44:51:299  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:44:51:299  INFO 7668 --- [main] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$473/0x0000000840373440
+22:44:51:348  INFO 7668 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+22:44:51:367  INFO 7668 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.49.1:8081 register finished
+22:44:51:762  INFO 7668 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:44:51:764  INFO 7668 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:44:51:782  INFO 7668 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:44:51:854  INFO 7668 --- [main] com.hmall.item.ItemApplication           : Started ItemApplication in 10.24 seconds (JVM running for 10.997)
+22:44:51:859  INFO 7668 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service.yaml, group=DEFAULT_GROUP
+22:44:51:859  INFO 7668 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service-local.yaml, group=DEFAULT_GROUP
+22:44:51:860  INFO 7668 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=item-service, group=DEFAULT_GROUP
+22:44:51:888  INFO 7668 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Receive server push request, request = NotifySubscriberRequest, requestId = 13
+22:44:51:895  INFO 7668 --- [nacos-grpc-client-executor-6] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Ack server push request, request = NotifySubscriberRequest, requestId = 13
+22:48:22:650  INFO 7668 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+22:48:22:651  INFO 7668 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+22:48:22:653  INFO 7668 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+22:58:14:027  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Server healthy check fail, currentConnection = 1778453023091_192.168.100.1_14863
+22:58:14:029  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+22:58:14:038  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Server healthy check fail, currentConnection = 1778453024948_192.168.100.1_14931
+22:58:14:038  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+22:58:14:039  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Server healthy check fail, currentConnection = 1778453029600_192.168.100.1_1103
+22:58:14:040  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+22:58:15:107  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Success to connect a server [192.168.100.128:8848], connectionId = 1778453833363_192.168.100.1_7709
+22:58:15:108  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Abandon prev connection, server is 192.168.100.128:8848, connectionId is 1778453024948_192.168.100.1_14931
+22:58:15:108  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : Close current connection 1778453024948_192.168.100.1_14931
+22:58:15:125  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Notify disconnected event to listeners
+22:58:15:179  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Success to connect a server [192.168.100.128:8848], connectionId = 1778453833365_192.168.100.1_7710
+22:58:15:179  INFO 7668 --- [nacos-grpc-client-executor-181] c.a.n.c.remote.client.grpc.GrpcClient    : [1778453024948_192.168.100.1_14931]Ignore complete event,isRunning:true,isAbandon=true
+22:58:15:179  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Success to connect a server [192.168.100.128:8848], connectionId = 1778453833359_192.168.100.1_7708
+22:58:15:179  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Abandon prev connection, server is 192.168.100.128:8848, connectionId is 1778453023091_192.168.100.1_14863
+22:58:15:179  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : Close current connection 1778453023091_192.168.100.1_14863
+22:58:15:179  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Abandon prev connection, server is 192.168.100.128:8848, connectionId is 1778453029600_192.168.100.1_1103
+22:58:15:181  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : Close current connection 1778453029600_192.168.100.1_1103
+22:58:15:181  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Notify disconnected event to listeners
+22:58:15:183  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Notify disconnected event to listeners
+22:58:15:187  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [29766a59-57bc-4024-b456-2c2371afba90_config-0] Notify connected event to listeners.
+22:58:15:197  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Notify connected event to listeners.
+22:58:15:197  INFO 7668 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Notify connected event to listeners.
+22:58:15:210  WARN 7668 --- [nacos-grpc-client-executor-195] c.a.n.c.remote.client.grpc.GrpcClient    : [1778453023091_192.168.100.1_14863]Ignore error event,isRunning:true,isAbandon=true
+22:58:15:210  WARN 7668 --- [nacos-grpc-client-executor-185] c.a.n.c.remote.client.grpc.GrpcClient    : [1778453029600_192.168.100.1_1103]Ignore error event,isRunning:true,isAbandon=true
+22:58:16:148  INFO 7668 --- [nacos-grpc-client-executor-188] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Receive server push request, request = NotifySubscriberRequest, requestId = 24
+22:58:16:149  INFO 7668 --- [nacos-grpc-client-executor-188] com.alibaba.nacos.common.remote.client   : [73a24e80-566e-4d35-9b8d-defb9d55a2d5] Ack server push request, request = NotifySubscriberRequest, requestId = 24
+22:58:17:387  INFO 7668 --- [nacos-grpc-client-executor-183] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Receive server push request, request = NotifySubscriberRequest, requestId = 25
+22:58:18:274  INFO 7668 --- [nacos-grpc-client-executor-183] com.alibaba.nacos.common.remote.client   : [3867d62e-4a63-40a2-aae1-83791f021eeb] Ack server push request, request = NotifySubscriberRequest, requestId = 25
+23:16:57:975 DEBUG 7668 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+23:16:58:055 DEBUG 7668 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
+23:16:58:118 DEBUG 7668 --- [http-nio-8081-exec-3] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+23:17:12:126 DEBUG 7668 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==>  Preparing: SELECT id,name,price,stock,image,category,brand,spec,sold,comment_count,isAD,status,create_time,update_time,creater,updater FROM item WHERE id IN ( ? )
+23:17:12:126 DEBUG 7668 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : ==> Parameters: 317578(Long)
+23:17:12:128 DEBUG 7668 --- [http-nio-8081-exec-5] c.h.i.mapper.ItemMapper.selectBatchIds   : <==      Total: 1
+23:17:52:501  WARN 7668 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+23:17:52:502  WARN 7668 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+23:17:52:502  WARN 7668 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+23:17:52:504  WARN 7668 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+23:17:53:382  INFO 7668 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+23:17:53:387  INFO 7668 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+23:17:53:694  INFO 7668 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+23:17:53:694  INFO 7668 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@4958ccc7[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+23:17:53:694  INFO 7668 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1778453833365_192.168.100.1_7710
+23:17:53:694  INFO 7668 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@67d57f2e[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 435]
+23:17:53:695  WARN 7668 --- [nacos-grpc-client-executor-435] c.a.n.c.remote.client.grpc.GrpcClient    : [1778453833365_192.168.100.1_7710]Ignore error event,isRunning:false,isAbandon=false
+23:17:53:704  INFO 7668 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+23:17:53:855  INFO 7668 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+23:17:53:859  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]
+23:17:53:859  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]
+23:17:53:861  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]
+23:17:53:861  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]
+23:17:53:861  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]
+23:17:53:861  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]
+23:17:53:862  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]
+23:17:53:862  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]
+23:17:53:862  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]) will closed
+23:17:53:863  INFO 7668 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x70140a67, L:/192.168.100.1:14937 ! R:/192.168.100.128:8099]) will closed
+23:17:53:863  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]) will closed
+23:17:53:863  INFO 7668 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x91f65153, L:/192.168.100.1:14948 ! R:/192.168.100.128:8099]) will closed

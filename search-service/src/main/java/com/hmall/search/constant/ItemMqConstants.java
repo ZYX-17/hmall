@@ -1,4 +1,4 @@
-package com.hmall.item.constant;
+package com.hmall.search.constant;
 
 // 商品MQ常量
 public interface ItemMqConstants {
